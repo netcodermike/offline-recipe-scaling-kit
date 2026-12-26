@@ -39,3 +39,7 @@ No analytics or accounts are built in. Local file tools process only the paths y
 ## Development
 
 Run the validation commands above before submitting changes. GitHub Actions runs these checks on pushes and pull requests. See the workflow for the reproducible toolchain. A successful workflow verifies the tested paths; manual audio-device behavior is documented separately.
+
+## 1.5x
+
+Resize a recipe to a target serving count or scale every ingredient by a factor such as 1.5x.

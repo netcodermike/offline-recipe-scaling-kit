@@ -12,3 +12,4 @@ jobs:
         run: |
           swiftc main.swift -o recipe-kit
           ./recipe-kit --self-test
+          ./recipe-kit examples/recipe.json 1.5x
